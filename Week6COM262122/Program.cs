@@ -25,10 +25,40 @@
 
 
 Pet p1 = new Pet("Buddy", 3, "Dog");
-Person person1 = new Person("Alice", 25, p1);
+Pet p2 = new Pet("Whiskers", 2, "Cat");
+Pet p3 = new Pet("Tweety", 1, "Bird");
+Person person1 = new Person("Alice", 25);
 
-Console.WriteLine(person1.Name);
-Console.WriteLine(person1.Age);
-Console.WriteLine(person1.OwnedPet.PetName);
+person1.AddPet(p1);
+person1.AddPet(p2);
+person1.AddPet(p3);
+
+person1.DisplayPets();
+
+person1.RemovePet();
+person1.DisplayPets();
+
+
+
+
+
+
+
+
+
+
+
+
+//Book b1 = new Book("The Great Gatsby", "F. Scott Fitzgerald");
+//Student s1 = new Student("John", 20, 85, b1);
+
+//Console.WriteLine(s1.Name);
+//Console.WriteLine(s1.StudentBook.Title);
+//Console.WriteLine(s1.StudentBook.Author);
+
+//List<int> numlist = new List<int>();
+//numlist.Add(1);
+//numlist.Add(2);
+
 
 
