@@ -6,10 +6,15 @@ namespace Week6COM262122
 {
     internal class Bird
     {
-        public string name;
-        public int age;
-        public string featherColor;
-        public string species;
+        private string name;
+        private int age;
+        private string featherColor;
+        private string species;
+
+        public string Name { get => name; set => name = value; }
+        public int Age { get => age; set => age = value; }
+        public string FeatherColor { get => featherColor; set => featherColor = value; }
+        public string Species { get => species; set => species = value; }
 
         public Bird(string name, int age, string featherColor, string species)
         {
